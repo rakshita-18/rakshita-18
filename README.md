@@ -1,58 +1,37 @@
-Hi 👋, I'm Rakshita Shirahatti
+# Hi there, I'm Rakshita Shirahatti! 👋
 
-🎓 Computer Science Engineering Graduate
+💻 **Aspiring Software Engineer | Java Full-Stack Developer | React Developer**
 
-💻 Aspiring Java Full Stack Developer
+I'm a 2026 Computer Science Engineering graduate passionate about building interactive, scalable and user-friendly applications. I enjoy turning ideas into working software, exploring new technologies and solving real-world problems through code.
 
-🚀 Passionate about building real-world applications and continuously improving my development skills.
+🌱 **A little about me:**
 
-🌱 Currently learning **Spring Boot, REST APIs, and Full Stack Development**.
+- 🎓 Computer Science Engineering graduate from S. G. Balekundri Institute of Technology.
+- 💻 Currently pursuing Java Full-Stack Development training at QSpiders, Pune.
+- 🚀 Interested in frontend, backend and full-stack development.
+- 🔧 Experienced in building responsive websites, REST APIs and database-driven applications through projects.
+- 📚 Currently exploring React.js, Spring Boot, Node.js and Express.js.
+- 🧠 Continuously improving my problem-solving and programming skills.
+- 🤝 Open to internships, software development opportunities and collaborative projects.
 
-💼 Open to **Software Developer, Java Developer, and Entry-Level Opportunities**.
+### 🛠️ Technical Skills
 
-🛠️ Technical Skills
+- **Languages:** Java, JavaScript, SQL
+- **Frontend:** HTML5, CSS3, React.js
+- **Backend:** JDBC, Spring Boot, Hibernate, REST APIs, Node.js (Basics), Express.js (Basics)
+- **Databases:** MySQL, Firebase
+- **Tools:** GitHub, VS Code, Eclipse, IntelliJ IDEA, MySQL Workbench
 
-**Backend**
+### 🚀 Featured Projects
 
-* Java
-* JDBC
+- **ECHO:** A full-stack media management system.
+- **AI-Based Lecture-to-Notes Converter:** An application that converts lecture recordings into structured notes.
+- **Snakyy:** An event-driven 2D application with dynamic state management.
 
-**Frontend**
+### 📫 Let's Connect
 
-* HTML
-* CSS
-* JavaScript
+- **LinkedIn:** [Rakshita Shirahatti](https://www.linkedin.com/in/rakshita-shirahatti-81807227b/)
+- **Email:** rakshitashirahatti1804@gmail.com
+- **Location:** Pune, India
 
-**Database**
-
-* MySQL
-* SQL
-
-**Programming Languages**
-
-* Java
-* C
-* Python (Basic)
-
-**Tools**
-
-* Git
-* GitHub
-* VS Code
-* Postman
-* Eclipse IDE
-
-## 📚 Currently Learning
-
-* Spring Boot
-* REST APIs
-* Frontend Integration
-* Data Structures & Algorithms (Java)
-* SQL Optimization
-* Interview Preparation
-
-🎯 Career Goal
-
-To build scalable and efficient software solutions while continuously learning and growing as a Java Backend/Full Stack Developer.
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+✨ *Learning every day, building with curiosity and growing one line of code at a time.*
